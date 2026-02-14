@@ -1,0 +1,152 @@
+body{
+   background-color: rgb(0, 0,0, 0.5);
+   width: 400px;
+   height: auto;
+   display: flex;
+   justify-content: flex-start;
+   text-align: center;
+}
+.naruto{
+   animation: float 3s ease-in-out infinite;
+
+    width: 250px;
+    height: 300px;
+    border: solid,2px;
+    border-color:  rgb(253, 160, 21);
+transition: transform 0.3s,;
+}
+.naruto:hover{
+   transform: translateY(-15px);
+}
+.bleach:hover{
+   transform: translateY(-15px);
+}
+.video h1{
+   color: rgb(255, 255, 255);
+   font-size: 42px;
+font-style: bold;
+justify-content: start;
+display: flex;
+text-align: center;
+margin-left: 40px;
+margin-top: 10px;
+animation: color 6s linear infinite;
+text-decoration: underline;
+}
+p{display: flex;
+   justify-self: start;
+    color: rgb(255, 255, 255);
+    font-size: 18px;
+    font-style: italic;
+animation: color 6s linear infinite;
+left: 0%;
+}
+@media screen and (max-width: 420px) {
+  p {
+    font-size: 18px;
+  }
+}
+.bleach{
+   animation: float 3s ease-in-out infinite;
+margin-top: 100px;
+   width: 250px;
+    height: 300px;
+border: solid,2px;
+transition: transform 0.3s,;
+border-color:  rgb(215, 32, 32);
+}
+
+#nrt{
+   width: 250px;
+   height: 70px;
+   margin-top: 0%;
+border: none;
+cursor: pointer;
+background-color:rgb(253, 160, 21);
+font-style: italic;
+font-size:30px;
+margin-bottom: 100px;
+}
+#blc{
+    width: 250px;
+    height: 70px;
+    margin-top: 0%;
+    border: none;
+    background-color: rgb(215, 32, 32);
+    font-style: italic;
+    font-size:30px;
+cursor: pointer;
+ }
+ #nrt:hover{
+    background-color: rgb(249, 190, 101);
+ }
+ #nrt:active{
+    background-color: rgb(151, 94, 10);
+
+ }
+ #blc:hover{
+    background-color: rgb(248, 120, 120);
+ }
+ #blc:active{
+    background-color: rgb(141, 14, 14);
+
+ }
+ .video{
+  
+height: auto;
+
+display: flex;
+
+overflow: hidden;
+
+ }
+ @keyframes float {
+   0%, 100% {
+     transform: translateY(0);
+   }
+   50% {
+     transform: translateY(-20px);
+   }
+ }
+ 
+ .options{
+   display: inline-block;
+   justify-content: start;
+
+   margin-top: 170px;
+   padding: 15px;
+gap: 289px;
+padding-top: 25px;
+width: 100%;
+}
+video{
+   max-width: 420px;
+      min-height: 100%;
+ position: fixed;
+top: 0%;
+left: 0%;
+ z-index: -1;
+object-fit: cover;
+}
+.try{ 
+min-width:1100px ;
+min-height: 100%;
+text-align: center;
+justify-content: center;
+top: 0%;
+left: 0%;
+}
+.text{
+   display: flex;
+justify-content: start;
+text-align: center;
+}
+@keyframes color{
+   0%{    color: rgb(255, 255, 255);
+}
+      50%{    color:rgb(253, 160, 21);}
+   100%{    color:  rgb(215, 32, 32);
+}
+
+
+}
